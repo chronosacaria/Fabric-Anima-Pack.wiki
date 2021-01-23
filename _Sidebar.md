@@ -7,7 +7,7 @@
 * Mortal
 * Demon
 
-**[Origins]()**
+**Origins**
 * [Bat Soul](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Bat-Soul)
 * [Bee Soul](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Bee-Soul)
 * [Cat Soul](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Cat-Soul)
