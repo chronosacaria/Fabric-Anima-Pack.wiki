@@ -1,6 +1,6 @@
 **Fabric Anima Wiki**
 
-* [Home]()
+* [Home](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki)
 
 **[Soul Types](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Souls-Type)**
 
