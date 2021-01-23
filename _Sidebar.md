@@ -4,8 +4,8 @@
 
 **[Soul Types](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Souls-Type)**
 
-* [Mortal](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Mortal)
-* [Demon](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Demon)
+* Mortal
+* Demon
 
 **[Origins]()**
 * [Bat Soul](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Bat-Soul)
