@@ -8,7 +8,7 @@
 * [Demon]()
 
 **[Origins]()**
-* [Bat Soul]()
+* [Bat Soul](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Bat-Soul)
 * [Cat Soul]()
 * [Cod Soul]()
 * [Fox Soul]()
