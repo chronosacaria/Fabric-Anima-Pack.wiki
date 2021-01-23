@@ -2,12 +2,12 @@
 
 * [Home]()
 
-**Soul Types**
+**[Soul Types]()**
 
 * [Mortal]()
 * [Demon]()
 
-**Origins**
+**[Origins]()**
 * [Bat Soul]()
 * [Cat Soul]()
 * [Cod Soul]()
