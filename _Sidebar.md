@@ -2,7 +2,7 @@
 
 * [Home]()
 
-**[Soul Types]()**
+**[Soul Types](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Souls-Type)**
 
 * [Mortal]()
 * [Demon]()
