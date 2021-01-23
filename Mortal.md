@@ -1,0 +1,1 @@
+This is the typical Minecraft experience. Everything plays the same as it normally would. When you die, and if all goes well, you find yourself at your last resting point with a whole new body.
