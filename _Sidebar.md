@@ -2,12 +2,8 @@
 
 * [Home](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki)
 
-**[Soul Types](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Souls-Type)**
+**Souls**
 
-* Mortal
-* Demon
-
-**Origins**
 * [Bat Soul](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Bat-Soul)
 * [Bee Soul](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Bee-Soul)
 * [Cat Soul](https://github.com/chronosacaria/Fabric-Anima-Pack/wiki/Cat-Soul)
